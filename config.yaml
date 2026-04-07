@@ -1,0 +1,27 @@
+server:
+  port: "8080"
+  read_timeout: 60s
+  write_timeout: 60s
+
+database:
+  host: "localhost"
+  port: "5432"
+  user: "postgres"
+  password: "rootpassword"
+  dbname: "stock_analyzer"
+  sslmode: "disable"
+
+llm:
+  provider: "openai"
+  openai_key: "sk-gzswbdfblqolhczgzyzwmdufdwhaarlgzbwcalfnuywrhcig"
+  openai_url: "https://api.siliconflow.cn"
+  claude_key: ""
+  claude_url: ""
+  model: "Pro/zai-org/GLM-4.7"
+  temperature: 0.7
+  max_tokens: 4000
+
+stock:
+  data_source: "akshare"
+  akshare_path: ""
+  update_interval: 5m
